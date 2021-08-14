@@ -1,3 +1,5 @@
+### View the site here: https://netflix-clone-fb7a5.web.app/
+
 ### Technologies used:
 - [React JS](https://reactjs.org/) for the frontend
 - [TMDB API](https://developers.themoviedb.org/3) for getting the movie data
